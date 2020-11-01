@@ -3,7 +3,9 @@
 ## 開発について
 ## 進捗
 [たま]
-入浴状況取得：
+###Swagger hub:
+https://app.swaggerhub.com/apis/ToruTamahashi/AnshinFlow/1.0.1
+###入浴状況取得：
 curl -X GET "https://virtserver.swaggerhub.com/ToruTamahashi/AnshinFlow/1.0.1/api/status" -H  "accept: application/json"
 ## 作業できる時間
 [髙城]  
