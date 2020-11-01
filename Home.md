@@ -2,6 +2,9 @@
 ## アプリについて
 ## 開発について
 ## 進捗
+[たま]
+入浴状況取得：
+curl -X GET "https://virtserver.swaggerhub.com/ToruTamahashi/AnshinFlow/1.0.1/api/status" -H  "accept: application/json"
 ## 作業できる時間
 [髙城]  
 11/1 10:00 - 19:00  
