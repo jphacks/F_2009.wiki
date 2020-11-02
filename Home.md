@@ -2,8 +2,11 @@
 ## アプリについて
 ## 開発について
 [川上]
-### IoTデバイスデータ用サーバ仕様
+### バックエンド仕様書（IoTデバイス管理）
 https://www.notion.so/30bea1832bd2475b9c1cf394def3b0fc
+### IoTデバイス仕様書
+フローチャートや物品リストなど \
+https://www.notion.so/IoT-07e1dbdd11db471bacc899c8df9d3650
 
 ## 進捗
 [たま]
