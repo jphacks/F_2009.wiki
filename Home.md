@@ -1,6 +1,10 @@
 # 目次
 ## アプリについて
 ## 開発について
+[川上]
+### IoTデバイスデータ用サーバ仕様
+https://www.notion.so/30bea1832bd2475b9c1cf394def3b0fc
+
 ## 進捗
 [たま]
 ### Swagger hub:
