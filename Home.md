@@ -21,6 +21,10 @@ curl -X GET "https://virtserver.swaggerhub.com/ToruTamahashi/AnshinFlow/1.0.1/ap
 ### フロントエンド(URLは変わりません）
 https://jphacks.github.io/F_2009/
 
+[川上]
+### 川上ToDo
+https://www.notion.so/ToDo-0fb9cdbe258b496594ca64004b65bc1f
+
 ## 作業できる時間
 [たかしょー]  
 11/1 10:00 - 19:00  
