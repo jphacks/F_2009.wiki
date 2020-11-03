@@ -16,6 +16,8 @@ https://app.swaggerhub.com/apis/ToruTamahashi/AnshinFlow/1.0.1
 curl -X GET "https://virtserver.swaggerhub.com/ToruTamahashi/AnshinFlow/1.0.1/api/status" -H  "accept: application/json"
 ### 過去一週間分の入浴時間取得：
 curl -X GET "https://virtserver.swaggerhub.com/ToruTamahashi/AnshinFlow/1.0.1/api/history/week" -H  "accept: application/json"
+### ユーザ登録：
+curl -X POST "https://virtserver.swaggerhub.com/ToruTamahashi/AnshinFlow/1.0.1/api/users/create" -H  "accept: application/json" -H  "Content-Type: application/json" -d "{\"user_id\":\"0123456789abcdefghij\"}"
 
 [たかしょー]
 ### フロントエンド(URLは変わりません）
