@@ -10,7 +10,7 @@ https://www.notion.so/IoT-07e1dbdd11db471bacc899c8df9d3650
 
 [たま]
 ### Swagger hub:
-https://app.swaggerhub.com/apis/ToruTamahashi/AnshinFlow/1.0.1
+https://app.swaggerhub.com/apis/ToruTamahashi/AnshinFlow/1.0.1 /
 入浴状況取得： /
 https://virtserver.swaggerhub.com/ToruTamahashi/AnshinFlow/1.0.1/api/status" /
 過去一週間分の入浴時間取得： /
