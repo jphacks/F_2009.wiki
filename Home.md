@@ -11,12 +11,12 @@ https://www.notion.so/IoT-07e1dbdd11db471bacc899c8df9d3650
 [たま]
 ### Swagger hub:
 https://app.swaggerhub.com/apis/ToruTamahashi/AnshinFlow/1.0.1
-### 入浴状況取得：
-curl -X GET "https://virtserver.swaggerhub.com/ToruTamahashi/AnshinFlow/1.0.1/api/status" -H  "accept: application/json"
-### 過去一週間分の入浴時間取得：
-curl -X GET "https://virtserver.swaggerhub.com/ToruTamahashi/AnshinFlow/1.0.1/api/history/week" -H  "accept: application/json"
-### ユーザ登録：
-curl -X POST "https://virtserver.swaggerhub.com/ToruTamahashi/AnshinFlow/1.0.1/api/users/create" -H  "accept: application/json" -H  "Content-Type: application/json" -d "{\"device_id\":\"0123456789abcdefghij\"}"
+#### 入浴状況取得：
+https://virtserver.swaggerhub.com/ToruTamahashi/AnshinFlow/1.0.1/api/status"
+#### 過去一週間分の入浴時間取得：
+https://virtserver.swaggerhub.com/ToruTamahashi/AnshinFlow/1.0.1/api/history/week
+#### ユーザ登録：
+https://virtserver.swaggerhub.com/ToruTamahashi/AnshinFlow/1.0.1/api/users/create
 
 [たかしょー]
 ### フロントエンド(URLは変わりません）
