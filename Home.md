@@ -31,7 +31,7 @@ POST /api/users/create
 ### フロントエンド(URLは変わりません）
 https://jphacks.github.io/F_2009/
 ### onesignal
-ONESIGNAL APP ID: b595fe79-9901-4849-80b4-8ac6eabe379e
+ONESIGNAL APP ID: b595fe79-9901-4849-80b4-8ac6eabe379e  
 REST API KEY: NTViNzgzOTctZjIzNy00MDUyLThiOTQtOGM2YzBhZTAzOGRk
 
 [とよ]
