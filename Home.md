@@ -17,7 +17,7 @@ https://virtserver.swaggerhub.com/ToruTamahashi/AnshinFlow/1.0.1/api/status" \
 https://virtserver.swaggerhub.com/ToruTamahashi/AnshinFlow/1.0.1/api/history/week \
 ユーザ登録： \
 https://virtserver.swaggerhub.com/ToruTamahashi/AnshinFlow/1.0.1/api/users/create 
-### 本番環境APIのURI
+### 本番環境APIエンドポイント
 ベースURL \
 http://anshinfurow.hackwebapps.net \
 入浴状況取得： \
