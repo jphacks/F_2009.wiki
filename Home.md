@@ -23,7 +23,7 @@ http://anshinfurow.hackwebapps.net/api/status \
 過去一週間分の入浴時間取得： \
 http://anshinfurow.hackwebapps.net/api/history/week \
 ユーザ登録: \
-http://anshinfurow.hackwebapps.net/api/user/create  \
+http://anshinfurow.hackwebapps.net/api/user/create  
 
 [たかしょー]
 ### フロントエンド(URLは変わりません）
