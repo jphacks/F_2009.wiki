@@ -19,7 +19,7 @@ https://virtserver.swaggerhub.com/ToruTamahashi/AnshinFlow/1.0.1/api/history/wee
 https://virtserver.swaggerhub.com/ToruTamahashi/AnshinFlow/1.0.1/api/users/create 
 ### 本番環境APIのURI
 ベースURL \
-http://anshinfurow.hackwebapps.net
+http://anshinfurow.hackwebapps.net \
 入浴状況取得： \
 GET /api/status \
 過去一週間分の入浴時間取得： \
