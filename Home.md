@@ -8,7 +8,6 @@ https://www.notion.so/30bea1832bd2475b9c1cf394def3b0fc
 フローチャートや物品リストなど \
 https://www.notion.so/IoT-07e1dbdd11db471bacc899c8df9d3650
 
-## 進捗
 [たま]
 ### Swagger hub:
 https://app.swaggerhub.com/apis/ToruTamahashi/AnshinFlow/1.0.1
@@ -22,6 +21,12 @@ curl -X POST "https://virtserver.swaggerhub.com/ToruTamahashi/AnshinFlow/1.0.1/a
 [たかしょー]
 ### フロントエンド(URLは変わりません）
 https://jphacks.github.io/F_2009/
+
+[とよ]
+### デザイン
+https://xd.adobe.com/view/6185d1d7-654f-4385-819f-7624bcc6c742-34d6
+
+## 進捗
 
 [川上]
 ### 川上ToDo
