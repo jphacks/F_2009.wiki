@@ -16,7 +16,14 @@ https://virtserver.swaggerhub.com/ToruTamahashi/AnshinFlow/1.0.1/api/status" \
 過去一週間分の入浴時間取得： \
 https://virtserver.swaggerhub.com/ToruTamahashi/AnshinFlow/1.0.1/api/history/week \
 ユーザ登録： \
-https://virtserver.swaggerhub.com/ToruTamahashi/AnshinFlow/1.0.1/api/users/create
+https://virtserver.swaggerhub.com/ToruTamahashi/AnshinFlow/1.0.1/api/users/create 
+### 本番環境APIのURI
+入浴状況取得： \
+http://anshinfurow.hackwebapps.net/api/status \
+過去一週間分の入浴時間取得： \
+http://anshinfurow.hackwebapps.net/api/history/week \
+ユーザ登録: \
+http://anshinfurow.hackwebapps.net/api/user/create \
 
 [たかしょー]
 ### フロントエンド(URLは変わりません）
