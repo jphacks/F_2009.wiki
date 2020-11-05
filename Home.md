@@ -12,7 +12,7 @@ https://www.notion.so/IoT-07e1dbdd11db471bacc899c8df9d3650
 ### DB仕様
 https://docs.google.com/document/d/1dWd-h3xYZmDbBt_bg17s4Y6AS2Awkbuyp-e70gQ2x90/edit?usp=sharing
 ### Swagger hub:
-~~ https://app.swaggerhub.com/apis/ToruTamahashi/AnshinFlow/1.0.1 ~~
+~~https://app.swaggerhub.com/apis/ToruTamahashi/AnshinFlow/1.0.1~~
 
 入浴状況取得： \
 https://virtserver.swaggerhub.com/ToruTamahashi/AnshinFlow/1.0.1/api/status" \
