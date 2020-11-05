@@ -9,6 +9,8 @@ https://www.notion.so/30bea1832bd2475b9c1cf394def3b0fc
 https://www.notion.so/IoT-07e1dbdd11db471bacc899c8df9d3650
 
 [たま]
+### DB仕様
+https://docs.google.com/document/d/1dWd-h3xYZmDbBt_bg17s4Y6AS2Awkbuyp-e70gQ2x90/edit?usp=sharing
 ### Swagger hub:
 https://app.swaggerhub.com/apis/ToruTamahashi/AnshinFlow/1.0.1 \
 入浴状況取得： \
