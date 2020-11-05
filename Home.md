@@ -1,5 +1,20 @@
 # 目次
 ## アプリについて
+
+## 発表&提出について
+Hacking Sprintでは90秒の短いスピーチでいかに製作したプロダクトの強みを伝えられるかが勝負.  
+Award Dayへの参加は，Githubも審査対象になるのでREADME.mdは特に力を入れて書いたほうが良い．
+
+### [プロダクト開発・提出方法](https://jphacks.github.io/2020-guideline/how-to-submit/#section1)
+
+
+### [審査基準&審査方法](https://jphacks.github.io/2020-guideline/how-to-submit/#section1)
+
+
+### [発表資料(まだできてないですが)](https://docs.google.com/presentation/d/1A-AoSak0amLjiCCmqNGIzSRYqxfPW6tgOZMV_D9FH68/edit?usp=sharing)
+
+### [エレベータピッチの作り方(slackリンク)](https://jphacks2020.slack.com/files/U01C97MGV6U/F01DVJYPTC4/jphacks2020_learning_sprint_day5.pdf)
+
 ## 開発について
 [川上]
 ### バックエンド仕様書（IoTデバイス管理）
@@ -82,7 +97,5 @@ https://www.notion.so/ToDo-0fb9cdbe258b496594ca64004b65bc1f
 11/5 17:00 - 18:30, 20:00 ~\
 11/6 13:00 - 17:00\
 11/7 9:00 ~
-
-
 
 ## その他 
