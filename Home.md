@@ -15,6 +15,14 @@ Award Dayへの参加は，Githubも審査対象になるのでREADME.mdは特�
 
 ### [エレベータピッチの作り方(slackリンク)](https://jphacks2020.slack.com/files/U01C97MGV6U/F01DVJYPTC4/jphacks2020_learning_sprint_day5.pdf)
 
+##　過去の受賞作品
+
+### [2019](https://jphacks.com/2019/result/innovator/)
+### [2018](https://jphacks.com/2018/result/)
+### [2017](https://jphacks.com/2017/result/)
+### [2016](https://jphacks.com/2016/result/)
+### [2015](https://jphacks.com/2015/result/)
+
 ## 開発について
 [川上]
 ### バックエンド仕様書（IoTデバイス管理）
