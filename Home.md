@@ -30,6 +30,13 @@ https://www.notion.so/30bea1832bd2475b9c1cf394def3b0fc
 ### IoTデバイス仕様書
 フローチャートや物品リストなど \
 https://www.notion.so/IoT-07e1dbdd11db471bacc899c8df9d3650
+### 入浴情報管理ページ
+http://kn46itblog.xsrv.jp/hackathon/jphacks2020/php_apis/test/dummyedit/record.php
+こちらから入浴情報の
+・新規登録
+・指定削除
+・一覧表示
+が可能となっています。
 
 [たま]
 ### DB仕様
